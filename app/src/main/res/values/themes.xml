@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Compose nu folosește acțiunea, dar aceasta e o temă existentă -->
+    </style>
+
+</resources>
